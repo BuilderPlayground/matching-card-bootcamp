@@ -4,6 +4,11 @@ A New York City-themed matching card game built with HTML, CSS, and JavaScript.
 
 The goal is to find all five matching pairs while keeping track of your misses along the way. The cards feature familiar NYC-inspired images, including pizza, bagels, taxis, the Statue of Liberty, and the subway.
 
+## Live Demo
+
+[Play NYC Match](https://nyc-match.pages.dev/)
+
+
 ![NYC Match](img/matching-card-game.png)
 
 ## How to Play
